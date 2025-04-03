@@ -1,5 +1,19 @@
 Welcome to the FemDOS wiki! :D
 
+## Commands
+`[ping]`, Just a simple test command  
+`[femc] [code]`, Run [FemC](https://github.com/CharliVanNood/FemDOS/wiki/FemC) commands  
+`[basic] [code]`, Run [BASIC](https://github.com/CharliVanNood/FemDOS/wiki/BASIC) commands  
+`[color]`, Toggle the background color  
+`[clear]`, Clear the screen  
+`[fl]`, Show the items in the current flow  
+`[go] [flow name]`, Change to a different flow  
+`[pong]`, The game pong  
+`[cat]`, Read a file  
+`[time]`, Time will show you the current time according to bios  
+`[timeset] [hour]`, Timeset will set the current hour  
+`[per]`, Performance will show you system details  
+
 ## Programming languages
 The current supported programming languages are:  
 [FemC](https://github.com/CharliVanNood/FemDOS/wiki/FemC), A custom python like programming language.  
