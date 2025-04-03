@@ -8,6 +8,7 @@ I initially made it as a joke which is why the syntax is so weird but I'm workin
 As of now the interpreter can only handle 32 lines of code, this is cause I made it before heap allocation, I am working on a new interpreter and I will carry it over to FemC once done.
 This new interpreter is BASIC and lives in it's own branch, for now it's better to use FemC as it has more functions for now.
 
+## Printing
 Printing is quite easy, you just write print and then the condition after:
 ```
 print true
@@ -16,6 +17,7 @@ print 10 + 10 * 10
 print 1 == 1
 ```
 
+## Color
 Changing the color of the console can be done with the color operator:
 ```
 color 15 0
@@ -42,6 +44,7 @@ Yellow = 14
 White = 15
 ```
 
+## Loops
 A loop is created like so:
 ```
 do
