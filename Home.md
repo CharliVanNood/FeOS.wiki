@@ -13,6 +13,7 @@ Welcome to the FemDOS wiki! :D
 `[time]`, Time will show you the current time according to bios  
 `[timeset] [hour]`, Timeset will set the current hour  
 `[per]`, Performance will show you system details  
+`[run] [file name]`, Run runs the actual files, this will use [BASIC](https://github.com/CharliVanNood/FemDOS/wiki/BASIC) or [FemC](https://github.com/CharliVanNood/FemDOS/wiki/FemC) depending on the file extension
 
 ## Programming languages
 The current supported programming languages are:  
