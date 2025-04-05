@@ -4,7 +4,7 @@ I've modeled this interpreter as much like the real Basic as possible,
 
 ## Comments
 To create single line comments you can do this like this:  
-```
+```basic
 ' this is a comment
 ' and so is this
 ```
@@ -12,7 +12,7 @@ This comment will persist until the end of the line, which is dictated by a \n o
 
 ## Printing
 Printing is done with the `PRINT` statement, it works on most data types,  
-```
+```basic
 PRINT TRUE
 PRINT FALSE
 PRINT "Hello World"
@@ -22,7 +22,7 @@ PRINT 1 == 2 ' which returns FALSE accordingly
 ## Boolean operations
 There's a number of boolean operations available, as of writing only `==` has been enabled  
 Here are some examples:
-```
+```basic
 1 == 1
 TRUE == FALSE
 1 == 2
@@ -31,7 +31,7 @@ TRUE == FALSE
 ## Inversion
 With the `NOT` operator it's possible to invert values, as of writing this is only on boolean values.  
 Here are some examples:
-```
+```basic
 PRINT NOT TRUE ' this returns False
 PRINT NOT FALSE ' this returns True
 ```
