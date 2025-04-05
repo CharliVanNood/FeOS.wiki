@@ -20,10 +20,18 @@ PRINT 1 == 2 ' which returns FALSE accordingly
 ```
 
 ## Boolean operations
-There's a number of boolean operations available, as of writing only `==` has been enabled
+There's a number of boolean operations available, as of writing only `==` has been enabled  
+Here are some examples:
 ```
 1 == 1
 TRUE == FALSE
 1 == 2
 ```
-These are some examples
+
+## Inversion
+With the `NOT` operator it's possible to invert values, as of writing this is only on boolean values.  
+Here are some examples:
+```
+PRINT NOT TRUE ' this returns False
+PRINT NOT FALSE ' this returns True
+```
