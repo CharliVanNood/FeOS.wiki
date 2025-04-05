@@ -35,3 +35,13 @@ Here are some examples:
 PRINT NOT TRUE ' this returns False
 PRINT NOT FALSE ' this returns True
 ```
+
+## Variables
+Variables can be created by using `=`, just place the variable name on the left and the value on the right.
+Here are some examples:
+```basic
+a = 20
+b = 10
+PRINT a + b ' this returns 30
+PRINT a == b ' this returns False
+```
