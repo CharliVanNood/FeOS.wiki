@@ -45,3 +45,12 @@ b = 10
 PRINT a + b ' this returns 30
 PRINT a == b ' this returns False
 ```
+
+## Loops
+We have 1 type of loop as of now, it's just an infinite loop.  
+To create this loop you have to use `LOOP` an example would be:  
+```basic
+DO
+   PRINT "loop"
+LOOP
+```
