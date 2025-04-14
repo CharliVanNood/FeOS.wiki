@@ -14,8 +14,8 @@ Welcome to the FemDOS wiki! :D
 `[timeset] [hour]`, Timeset will set the current hour  
 `[per]`, Performance will show you system details  
 `[run] [file name]`, Run runs the actual files, this will use [BASIC](https://github.com/CharliVanNood/FemDOS/wiki/BASIC) or [FemC](https://github.com/CharliVanNood/FemDOS/wiki/FemC) depending on the file extension  
-`[nyo] [message]` Chat with the o so amazing [Nyo](https://github.com/CharliVanNood/FemDOS/wiki/Nyo) :D  
-`[imagine] [file name]` Displays an image on the right, implemented by [Nyaaki](https://github.com/CharliVanNood/FemDOS/wiki/Nyaaki)!  
+`[nyo] [message]`, Chat with the o so amazing [Nyo](https://github.com/CharliVanNood/FemDOS/wiki/Nyo) :D  
+`[imagine] [file name]`, Displays an image on the right, implemented by [Nyaaki](https://github.com/CharliVanNood/FemDOS/wiki/Nyaaki)!  
 
 ## Programming languages
 The current supported programming languages are:  
@@ -24,3 +24,8 @@ The current supported programming languages are:
 
 ## External Applications
 [FemDOS Image Converter](https://github.com/Nyaaki/FemDosImageConversion) - Made by Nyaaki to convert images to the custom FemDOS format!
+
+## Test Commands
+We also have some test commands, these are:  
+`[imgtest]`, This command is used to quickly test the way images are renedered.  
+`[char] [character]` This command is used to get the byte code for a certain character, used for font making.  
