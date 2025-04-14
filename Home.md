@@ -6,8 +6,8 @@ Welcome to the FemDOS wiki! :D
 `[basic] [code]`, Run [BASIC](https://github.com/CharliVanNood/FemDOS/wiki/BASIC) commands  
 `[color]`, Toggle the background color  
 `[clear]`, Clear the screen  
-`[fl]`, Show the items in the current flow  
-`[go] [flow name]`, Change to a different flow  
+`[fl]`, Show the items in the current [flow](https://github.com/CharliVanNood/FemDOS/wiki/Flows)  
+`[go] [flow name]`, Change to a different [flow](https://github.com/CharliVanNood/FemDOS/wiki/Flows)  
 `[pong]`, The game pong  
 `[cat]`, Read a file  
 `[time]`, Time will show you the current time according to bios  
