@@ -7,9 +7,9 @@ Welcome to the FemDOS wiki! :D
 `[clear]`, Clear the screen  
 `[fl]`, Show the items in the current [flow](https://github.com/CharliVanNood/FemDOS/wiki/Flows)  
 `[go] [flow name]`, Change to a different [flow](https://github.com/CharliVanNood/FemDOS/wiki/Flows)  
-`[pong]`, The game pong  
+`[pong]`, The game pong (NOT FUNCTIONAL YET)  
 `[cat]`, Read a file  
-`[time]`, Time will show you the current time according to bios  
+`[time]`, Time will show you the current time according to bios (Also visible in the second window)  
 `[timeset] [hour]`, Timeset will set the current hour  
 `[per]`, Performance will show you system details  
 `[run] [file name]`, Run runs the actual files, this will use [BASIC](https://github.com/CharliVanNood/FemDOS/wiki/BASIC) or [FemC](https://github.com/CharliVanNood/FemDOS/wiki/FemC) depending on the file extension  
