@@ -1,7 +1,6 @@
 Welcome to the FemDOS wiki! :D
 
 ## Commands
-`[ping]`, Just a simple test command  
 `[femc] [code]`, Run [FemC](https://github.com/CharliVanNood/FemDOS/wiki/FemC) commands  
 `[basic] [code]`, Run [BASIC](https://github.com/CharliVanNood/FemDOS/wiki/BASIC) commands  
 `[color]`, Toggle the background color  
@@ -28,5 +27,6 @@ The current supported programming languages are:
 
 ## Test Commands
 We also have some test commands, these are:  
+`[ping]`, Just a simple test command, This was the first command ever added.  
 `[imgtest]`, This command is used to quickly test the way images are renedered.  
 `[char] [character]` This command is used to get the byte code for a certain character, used for font making.  
