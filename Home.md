@@ -23,7 +23,8 @@ The current supported programming languages are:
 [BASIC](https://github.com/CharliVanNood/FemDOS/wiki/BASIC), The full re implementation of BASIC.  
 
 ## External Applications
-[FemDOS Image Converter](https://github.com/Nyaaki/FemDosImageConversion) - Made by Nyaaki to convert images to the custom FemDOS format!
+[FemDOS Image Converter](https://github.com/Nyaaki/FemDosImageConversion) - Made by Nyaaki to convert images to the accepted FemDOS format!
+[FemDOS Assembler](https://github.com/CharliVanNood/FemDOSAssembler) - Made by Charli to convert images to bytecode accepted by FemDOS!
 
 ## Test Commands
 We also have some test commands, these are:  
