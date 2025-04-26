@@ -54,3 +54,17 @@ DO
    PRINT "loop"
 LOOP
 ```
+
+## Sleep
+In our basic implementation we have the amazing command sleep,  
+With sleep you can make your code wait for a certain amount of milliseconds or wait until a key press.  
+
+This code will wait for 1 second:
+```basic
+SLEEP 1000
+```
+
+This code will wait until any key is pressed:
+```basic
+SLEEP
+```
