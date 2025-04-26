@@ -2,6 +2,7 @@ Welcome to BASIC, don't worry we're gonna keep this tutorial quite Basic.
 
 I've modeled this interpreter as much like the real Basic as possible,  
 
+# Operators
 ## Comments
 To create single line comments you can do this like this:  
 ```basic
