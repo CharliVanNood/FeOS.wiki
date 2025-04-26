@@ -79,3 +79,22 @@ SLEEP 1000
 END
 SLEEP 1000 ' This wont run cause the program ended before this
 ```
+
+# Examples
+## Small Cookie Clicker example
+This is a small cookie clicker I wrote to show the current functionality  
+As of now it would run forever cause there isn't a quit command yet  
+```basic
+PRINT \"Cookie Clicker\"
+
+cookies = 0
+PRINT \"Press a key for a cookie\"
+SLEEP ' Wait for initial key press
+
+DO
+   cookies = cookies + 1
+   PRINT \"+1 cookie, now:\"
+   PRINT cookies
+   SLEEP ' Wait for a key press
+LOOP
+```
