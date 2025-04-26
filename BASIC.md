@@ -44,6 +44,7 @@ a = 20
 b = 10
 PRINT a + b ' this returns 30
 PRINT a == b ' this returns False
+PRINT a + 2 ' this returns 22
 ```
 
 ## Loops
