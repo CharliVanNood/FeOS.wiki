@@ -49,13 +49,20 @@ PRINT a + 2 ' this returns 22
 ```
 
 ## Loops
-We have 1 type of loop as of now, it's just an infinite loop.  
-To create this loop you have to use `LOOP` an example would be:  
+We have 1 type of loop as of now but there are 2 ways to use it.  
+To create an infinite loop you have to use `LOOP` an example would be:  
 ```basic
 DO
    PRINT "loop"
 LOOP
 ```
+If you want a loop with an actual set end you could do this:  
+```basic
+DO
+   PRINT "loop"
+LOOP 10
+```
+This will loop for 10 times
 
 ## Sleep
 In our basic implementation we have the amazing command sleep,  
