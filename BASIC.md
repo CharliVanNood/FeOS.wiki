@@ -115,6 +115,21 @@ In this example a rectangle will be drawn at x:10 y:30 with width 50, height 10 
 RECT 10 30 50 10 15
 ```
 
+## If
+With if you can check certain conditions, just like in most programming languages
+```basic
+IF 1 == 1
+   PRINT "1 is 1"
+END
+```
+This will work with any bool variable or condition, just like:
+```basic
+a = TRUE
+IF a
+   PRINT "a is true"
+END
+```
+
 # Examples
 ## Small Cookie Clicker example
 This is a small cookie clicker I wrote to show the current functionality  
