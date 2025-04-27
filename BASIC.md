@@ -78,13 +78,13 @@ This code will wait until any key is pressed:
 SLEEP
 ```
 
-## End
+## Quit
 We use the standard END command to end the program  
 
 This code will End after 1 second:  
 ```basic
 SLEEP 1000
-END
+QUIT
 SLEEP 1000 ' This wont run cause the program ended before this
 ```
 
