@@ -88,6 +88,33 @@ END
 SLEEP 1000 ' This wont run cause the program ended before this
 ```
 
+## Pixel
+With pixel it's possible to set a pixel in the app frame  
+This example will set a pixel at x:10 y:15 to color 15 which is white
+```basic
+PIXEL 10 15 15
+```
+This example will set a pixel at x:10 y:16 to color 10 which is black
+```basic
+PIXEL 10 16 0
+```
+We have 256 colors, with the get_rgb() method it's possible to select one
+
+## Rect
+With rect it's possible to create a rectangle without having to set each pixel individually  
+In this example a rectangle will be drawn at x:10 y:10 with width 10 on each side and color white (15)
+```basic
+RECT 10 10 10 10 15
+```
+In this example a rectangle will be drawn at x:10 y:30 with width 10 on each side and color white (15)
+```basic
+RECT 10 30 10 10 15
+```
+In this example a rectangle will be drawn at x:10 y:30 with width 50, height 10 and color white (15)
+```basic
+RECT 10 30 50 10 15
+```
+
 # Examples
 ## Small Cookie Clicker example
 This is a small cookie clicker I wrote to show the current functionality  
