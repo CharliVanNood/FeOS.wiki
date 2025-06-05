@@ -15,9 +15,9 @@ Welcome to the FemDOS wiki! :D
 `[run] [file name]`, Run runs the actual files, this will use [BASIC](https://github.com/CharliVanNood/FemDOS/wiki/BASIC) or [FemC](https://github.com/CharliVanNood/FemDOS/wiki/FemC) depending on the file extension  
 `[nyo] [message]`, Chat with the o so amazing [Nyo](https://github.com/CharliVanNood/FemDOS/wiki/Nyo) :D  
 `[imagine] [file name]`, Displays an image on the right, implemented by [Nyaaki](https://github.com/CharliVanNood/FemDOS/wiki/Nyaaki)!  
-`[blip] [file name]`, Opens the [Blip](https://github.com/CharliVanNood/FemDOS/wiki/Blip) application to edit files
-`[clram]`, This command clears the ram, also standing for clear ram and is part of the ram utils
-`[shram]`, This command shows the ram graph, also standing for show ram and is part of the ram utils
+`[blip] [file name]`, Opens the [Blip](https://github.com/CharliVanNood/FemDOS/wiki/Blip) application to edit files  
+`[clram]`, This command clears the ram, also standing for clear ram and is part of the ram utils  
+`[shram]`, This command shows the ram graph, also standing for show ram and is part of the ram utils  
 
 ## Programming languages
 The current supported programming languages are:  
