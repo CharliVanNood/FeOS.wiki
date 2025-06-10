@@ -23,7 +23,7 @@ Welcome to the FemDOS wiki! :D
 ## Programming languages
 The current supported programming languages are:  
 [FemC](https://github.com/CharliVanNood/FemDOS/wiki/FemC), A custom python like programming language.  
-[BASIC](https://github.com/CharliVanNood/FemDOS/wiki/BASIC), The full re implementation of BASIC.  
+[BASIC](https://github.com/CharliVanNood/FemDOS/wiki/BASIC), The re implementation of BASIC.  
 
 ## External Applications
 [FemDOS Image Converter](https://github.com/Nyaaki/FemDosImageConversion) - Made by Nyaaki to convert images to the accepted FemDOS format!  
