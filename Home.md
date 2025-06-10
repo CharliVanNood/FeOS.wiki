@@ -18,6 +18,7 @@ Welcome to the FemDOS wiki! :D
 `[blip] [file name]`, Opens the [Blip](https://github.com/CharliVanNood/FemDOS/wiki/Blip) application to edit files  
 `[clram]`, This command clears the ram, also standing for clear ram and is part of the [Ram Utils](https://github.com/CharliVanNood/FemDOS/wiki/Ram-Utils)  
 `[shram]`, This command shows the ram graph, also standing for show ram and is part of the [Ram Utils](https://github.com/CharliVanNood/FemDOS/wiki/Ram-Utils)  
+`[meram]`, This command merges a ram section, useful when debugging, also standing for merge ram and is part of the [Ram Utils](https://github.com/CharliVanNood/FemDOS/wiki/Ram-Utils)  
 
 ## Programming languages
 The current supported programming languages are:  
