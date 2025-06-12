@@ -1,0 +1,1 @@
+When I first started this operating system it kinda started as a joke, I wanted to build an operating system in rust cause it seemed quite difficult and not something you should want to do that quickly. My experience with assembly was really minimal which is why I chose to go with the [Writing an OS in Rust](https://os.phil-opp.com/) tutorial
