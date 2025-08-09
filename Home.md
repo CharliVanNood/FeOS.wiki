@@ -34,3 +34,5 @@ We also have some test commands, these are:
 `[ping]`, Just a simple test command, This was the first command ever added.  
 `[imgtest]`, This command is used to quickly test the way images are renedered.  
 `[char] [character]` This command is used to get the byte code for a certain character, used for font making.  
+`[scanpci]` This command is used to scan all pci devices.  
+`[network]` This is a command for manual network connecting (this is supposed to be automatic normally).  
